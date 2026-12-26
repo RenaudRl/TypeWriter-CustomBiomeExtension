@@ -67,7 +67,7 @@ PlaceholderAPI, prefix `%typewriter_custombiome_<key>%`. Keys: `current`, `id`, 
 
 ## 🧩 Requirements
 
-- Typewriter engine `0.9.0-beta-177`, on **Paper**.
+- Typewriter engine `0.9.0-beta-178`, on **Paper**.
 - **PacketEvents**: biome packets sent to clients.
 - **Quest extension** (for the objective entry).
 - Optional: WorldEdit / FastAsyncWorldEdit (region painting from a selection), PlaceholderAPI.

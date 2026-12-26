@@ -4,7 +4,7 @@ plugins {
 }
 
 group = "btcrenaud"
-version = "0.9"
+version = "0.10"
 
 repositories {
     maven("https://jitpack.io/")
@@ -19,7 +19,7 @@ repositories {
 
 dependencies {
     // Biome packets sent to clients.
-    compileOnly("com.github.retrooper:packetevents-spigot:2.13.0")
+    compileOnly("com.github.retrooper:packetevents-spigot:2.15.1")
 
     // Optional: region painting reads a WorldEdit selection when the plugin is present.
     compileOnly("com.fastasyncworldedit:FastAsyncWorldEdit-Bukkit:2.11.1") { isTransitive = false }
@@ -65,7 +65,7 @@ typewriter {
 
             Works on Paper and Folia. WorldEdit is optional and only used for selection painting.
         """.trimIndent()
-        engineVersion = "0.9.0-beta-177"
+        engineVersion = "0.9.0-beta-178"
         channel = com.typewritermc.moduleplugin.ReleaseChannel.BETA
         paper()
     }
